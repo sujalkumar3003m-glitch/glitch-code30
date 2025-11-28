@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="">
+  <meta name="author" content="">
+
+  <title>New Orleans Sports Club</title>
+
+  <!-- Bootstrap core CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom fonts for this template -->
+  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+  <link href='https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
+  <link href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
+
+  <!-- Custom styles for this template -->
+  <link href="css/clean-blog.min.css" rel="stylesheet">
+  <style>
+    /* small custom tweaks for sports look */
+    .masthead { background-size: cover; background-position: center; padding: 6rem 0; }
+    .club-heading h1 { font-weight: 700; }
+    .event-card { border-left: 4px solid #007bff; padding-left: 1rem; }
+    .schedule-item { display:flex; justify-content:space-between; }
+    .cta { background: #007bff; color: #fff; padding: .75rem 1rem; border-radius: .25rem; }
+  
+    /* Membership form styles */
+    .membership-form { background:#f8f9fa; padding:1.25rem; border-radius:.5rem; box-shadow: 0 2px 6px rgba(0,0,0,0.06);} 
+    .plan-card { border:1px solid rgba(0,0,0,0.06); border-radius:.5rem; padding:.75rem; }
+    .plan-card input { margin-right:.5rem; }
+    .form-row { display:flex; gap:.75rem; }
+    @media (max-width:576px){ .form-row{flex-direction:column;} }
+
+    /* color tweak for CTA */
+    .cta { background: linear-gradient(90deg,#0066d6,#00a3ff); color:#fff; padding:.75rem 1rem; border-radius:.35rem; text-decoration:none; }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">New Orleans Sports Club</a>
+      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+        Menu
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Post</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="masthead" style="background-image: url('https://i.pinimg.com/1200x/26/42/83/2642832f04b7bf7f483552c48a751755.jpg')">
+    <div class="overlay"></div>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 col-md-10 mx-auto">
+          <div class="site-heading">
+            <h1>New Orleans Sports Club</h1>
+            <span class="subheading">Play.Train.Compete.Belong</span>
+            <p class="mt-3"><a class="cta" href="#membership">Join Today</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- Main Content -->
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col-lg-8 col-md-10 mx-auto">
+
+        <!-- Upcoming Events -->
+        <section id="events">
+          <h2 class="mb-3">Upcoming Matches & Events</h2>
+
+          <div class="post-preview event-card mb-4">
+            <a href="#">
+              <h3 class="post-title">Riverdale FC vs. Eastwood United</h3>
+              <p class="post-subtitle">Sunday · November 23, 2025 · 4:00 PM · Riverdale Stadium</p>
+            </a>
+            <p class="post-meta">Organizer: <a href="#">Men's Football</a></p>
+          </div>
+
+          <div class="post-preview event-card mb-4">
+            <a href="#">
+              <h3 class="post-title">Community Fitness Bootcamp</h3>
+              <p class="post-subtitle">Saturday · November 15, 2025 · 8:00 AM · Club Grounds</p>
+            </a>
+            <p class="post-meta">Hosted by: <a href="#">Coaching Team</a></p>
+          </div>
+
+          <div class="post-preview event-card mb-4">
+            <a href="#">
+              <h3 class="post-title">Junior Tennis Tournament</h3>
+              <p class="post-subtitle">Saturday · December 6, 2025 · 9:00 AM · Courts A–D</p>
+            </a>
+            <p class="post-meta">Age groups: U12 / U14 / U16</p>
+          </div>
+
+          <hr>
+        </section>
+
+        <!-- Teams & Coaches -->
+        <section id="teams" class="mb-5">
+          <h2 class="mb-3">Teams & Coaches</h2>
+
+          <div class="post-preview mb-3">
+            <a href="#">
+              <h3 class="post-title">Men's Football</h3>
+              <h4 class="post-subtitle">Head Coach: Alex Turner</h4>
+            </a>
+            <p class="post-meta">Training: Tue & Thu · 6:30 PM</p>
+          </div>
+
+          <div class="post-preview mb-3">
+            <a href="#">
+              <h3 class="post-title">Women's Basketball</h3>
+              <h4 class="post-subtitle">Head Coach: Priya Shah</h4>
+            </a>
+            <p class="post-meta">Training: Mon & Wed · 7:00 PM</p>
+          </div>
+
+          <div class="post-preview mb-3">
+            <a href="#">
+              <h3 class="post-title">Junior Tennis Academy</h3>
+              <h4 class="post-subtitle">Coach: Miguel Santos</h4>
+            </a>
+            <p class="post-meta">Ages 6–16 · Sat mornings</p>
+          </div>
+
+          <hr>
+        </section>
+
+        <!-- Schedule Widget -->
+        <section id="schedule" class="mb-5">
+          <h2 class="mb-3">Weekly Schedule</h2>
+          <div class="list-group">
+            <div class="list-group-item schedule-item"> <strong>Mon</strong> <span>Women's Basketball · 7:00 PM</span> </div>
+            <div class="list-group-item schedule-item"> <strong>Tue</strong> <span>Men's Football · 6:30 PM</span> </div>
+            <div class="list-group-item schedule-item"> <strong>Wed</strong> <span>Women's Basketball · 7:00 PM</span> </div>
+            <div class="list-group-item schedule-item"> <strong>Thu</strong> <span>Men's Football · 6:30 PM</span> </div>
+            <div class="list-group-item schedule-item"> <strong>Sat</strong> <span>Junior Tennis / Fitness Classes · 8:00 AM</span> </div>
+          </div>
+        </section>
+
+        <!-- Membership CTA -->
+        <section id="membership" class="mb-5">
+          <h2 class="mb-3">Membership</h2>
+          <p>Become a member to access courts, training sessions, discounted events and more. We have plans for individuals, families and juniors.</p>
+
+          <!-- Membership form -->
+          <div class="membership-form">
+            <form id="membershipForm" novalidate>
+              <div class="form-group">
+                <label for="fullName">Full name</label>
+                <input type="text" class="form-control" id="fullName" placeholder="Jane Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group flex-fill">
+                  <label for="phone">Phone</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="+1 (234) 567-890">
+                </div>
+                <div class="form-group" style="min-width:180px;">
+                  <label for="plan">Select plan</label>
+                  <select id="plan" class="form-control">
+                    <option value="individual">Individual — $30/month</option>
+                    <option value="family">Family — $55/month</option>
+                    <option value="junior">Junior (under 18) — $15/month</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group mt-3">
+                <label>Payment method (placeholder)</label>
+                <div class="plan-card">
+                  <label><input type="radio" name="payment" value="card" checked> Credit / Debit Card</label><br>
+                  <label><input type="radio" name="payment" value="transfer"> Bank Transfer</label>
+                </div>
+              </div>
+
+              <div class="form-group mt-3">
+                <button type="submit" class="btn btn-primary">Request Membership</button>
+                <small class="form-text text-muted">We'll reach out to confirm details and next steps.</small>
+              </div>
+            </form>
+          </div>
+
+        </section>
+
+        <!-- Contact / Location -->
+        <section id="contact">
+          <h2 class="mb-3">Contact & Location</h2>
+          <p>New Orleans Sports Club · 123 Park Avenue · New Orleans City</p>
+          <p>Email: <a href="mailto:info@neworlensports.club">info@New Orleans Sports.Club</a> · Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+        </section>
+
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-lg-4">
+        <div class="card my-4">
+          <h5 class="card-header">Quick Links</h5>
+          <div class="card-body">
+            <ul class="list-unstyled mb-0">
+              <li><a href="#events">Upcoming Events</a></li>
+              <li><a href="#teams">Teams & Coaches</a></li>
+              <li><a href="#schedule">Weekly Schedule</a></li>
+              <li><a href="#membership">Membership</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card my-4">
+          <h5 class="card-header">Latest News</h5>
+          <div class="card-body">
+            <p class="mb-0">Congratulations to our Under-16 girls for winning the regional finals!</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer class="bg-light py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 col-md-10 mx-auto text-center">
+          <ul class="list-inline">
+            <li class="list-inline-item"><a href="#"><i class="fab fa-facebook fa-2x"></i></a></li>
+            <li class="list-inline-item"><a href="#"><i class="fab fa-instagram fa-2x"></i></a></li>
+            <li class="list-inline-item"><a href="#"><i class="fab fa-youtube fa-2x"></i></a></li>
+          </ul>
+          <p class="text-muted small">&copy; New Orleans Sports Club</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom scripts for this template -->
+  <script src="js/clean-blog.min.js"></script>
+
+  <script>
+    // Simple client-side validation and success message (no real payments)
+    document.addEventListener('DOMContentLoaded', function(){
+      var form = document.getElementById('membershipForm');
+      if(!form) return;
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var name = document.getElementById('fullName').value.trim();
+        var email = document.getElementById('email').value.trim();
+        if(!name || !email){
+          alert('Please provide your name and a valid email address.');
+          return;
+        }
+        // simulate submission
+        form.innerHTML = '<div class="text-center"><h5>Thanks, '+ (name.split(' ')[0] || name) +'!</h5><p>We received your membership request. Our team will contact you at <strong>'+email+'</strong>.</p></div>';
+      });
+    });
+  </script>
+
+</body>
+
+</html>
+
+ 
